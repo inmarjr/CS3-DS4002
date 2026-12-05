@@ -26,8 +26,6 @@ Please read: Hook Document.pdf and Rubric.pdf for an introduction to this case s
 
 # Reproducibility
 
-# Reproducibility
-
 This section walks through the full analysis, from raw data to final results. Running `IMDb_Reviews_Project.ipynb` top to bottom reproduces every table and figure.
 
 ## Step 1: Set up the environment
