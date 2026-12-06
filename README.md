@@ -25,7 +25,7 @@ Please read: Hook Document.pdf and Rubric.pdf for an introduction to this case s
 # Documentation 
 
 * DATA folder
-    * Access_Data
+    * Access_Data.md
 * OUTPUT folder
     * conclusion.md
     * confusion_matrix.png
