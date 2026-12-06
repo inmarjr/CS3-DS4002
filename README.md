@@ -77,3 +77,9 @@ Follow these steps to set up the project and run the code. What your analysis sh
 
 - See `Rubric.pdf` for what your analysis should include and the criteria for success.
 - See the `Supplemental Materials/` folder for the background readings.
+
+# References
+
+[1] A. L. Maas, R. E. Daly, P. T. Pham, D. Huang, A. Y. Ng, and C. Potts, "Learning word vectors for sentiment analysis," in *Proc. 49th Annu. Meeting Assoc. Comput. Linguistics: Human Language Technologies*, Portland, OR, USA, Jun. 2011, pp. 142–150. [Online]. Available: http://www.aclweb.org/anthology/P11-1015
+
+[2] A. L. Maas, "Large Movie Review Data Set," Stanford University, 2011. [Online]. Available: https://ai.stanford.edu/~amaas/data/sentiment/
