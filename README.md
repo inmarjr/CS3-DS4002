@@ -22,8 +22,25 @@ Please read: Hook Document.pdf and Rubric.pdf for an introduction to this case s
 | scikit-learn   |    1.6.1      |   	CountVectorizer, TfidfVectorizer, LogisticRegression, cross-validation, metrics    |
 | re   |  Python standard library       |   Regex text cleaning (no install needed)    |
 
-# Documentation
+# Documentation 
 
+* DATA folder
+    * Access_Data
+* OUTPUT folder
+    * conclusion.md
+    * confusion_matrix.png
+    * final_lr_model_performance.png
+    * review_length_by_sentiment.png
+    * top_negative_words.png
+    * top_positive_words.png
+    * word_count_v_tfidf.png
+* SCRIPTS folder
+    * IMDb_Reviews_Project.ipynb
+* LICENSE.md
+* README.md
+* Hook Document.pdf
+* Rubric.pdf
+  
 # Reproducibility
 
 Follow these steps to set up the project and run the code. What your analysis should contain and how it will be assessed is described in `Rubric.pdf`.
